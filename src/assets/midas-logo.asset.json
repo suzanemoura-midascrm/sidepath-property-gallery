@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "270dabf0-3911-4860-93a6-8b832be19ed2",
-  "project_id": "8302fdf3-904c-4477-a3cb-5d070cfedabb",
-  "url": "/__l5e/assets-v1/270dabf0-3911-4860-93a6-8b832be19ed2/midas-logo.png",
-  "r2_key": "a/v1/8302fdf3-904c-4477-a3cb-5d070cfedabb/270dabf0-3911-4860-93a6-8b832be19ed2/midas-logo.png",
-  "original_filename": "midas-logo.png",
-  "size": 3779,
   "content_type": "image/png",
-  "created_at": "2026-12-17T17:37:53Z"
+  "created_at": "2026-12-17T17:37:53Z",
+  "original_filename": "midas-logo.png",
+  "project_id": "d8bcbac6-1ab1-4ff4-8b70-7c40f9ceb009",
+  "r2_key": "a/v1/d8bcbac6-1ab1-4ff4-8b70-7c40f9ceb009/270dabf0-3911-4860-93a6-8b832be19ed2/midas-logo.png",
+  "size": 3779,
+  "url": "/__l5e/assets-v1/270dabf0-3911-4860-93a6-8b832be19ed2/midas-logo.png",
+  "version": 1
 }

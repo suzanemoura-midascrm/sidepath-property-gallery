@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "48b2b0eb-ef50-4307-a7e6-8cd15b338131",
-  "project_id": "8302fdf3-904c-4477-a3cb-5d070cfedabb",
-  "url": "/__l5e/assets-v1/48b2b0eb-ef50-4307-a7e6-8cd15b338131/chateau-living.png",
-  "r2_key": "a/v1/8302fdf3-904c-4477-a3cb-5d070cfedabb/48b2b0eb-ef50-4307-a7e6-8cd15b338131/chateau-living.png",
-  "original_filename": "chateau-living.png",
-  "size": 2569599,
   "content_type": "image/png",
-  "created_at": "2026-12-17T17:37:50Z"
+  "created_at": "2026-12-17T17:37:50Z",
+  "original_filename": "chateau-living.png",
+  "project_id": "d8bcbac6-1ab1-4ff4-8b70-7c40f9ceb009",
+  "r2_key": "a/v1/d8bcbac6-1ab1-4ff4-8b70-7c40f9ceb009/48b2b0eb-ef50-4307-a7e6-8cd15b338131/chateau-living.png",
+  "size": 2569599,
+  "url": "/__l5e/assets-v1/48b2b0eb-ef50-4307-a7e6-8cd15b338131/chateau-living.png",
+  "version": 1
 }
