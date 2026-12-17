@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start with the single property template at `/`; hash anchors connect sections of the same landing page.
+- Centralize demo data and browser-persisted theme preferences in `src/lib/property-demo.ts` to keep future data integration isolated.
+- All template color styling derives from theme variables, including the configurable primary fill.
